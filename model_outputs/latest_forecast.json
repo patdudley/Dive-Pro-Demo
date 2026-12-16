@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:54:04+00:00",
+  "generated_at": "2026-12-16T06:51:33+00:00",
   "spot_slug": "la-jolla",
   "spot_name": "La Jolla",
   "location": "La Jolla, San Diego",
@@ -44,13 +44,14 @@
   ],
   "positive_factors": [
     "Overall swell load is modest.",
+    "Wind looks manageable for the morning window.",
     "Wave energy is on the lower side."
   ],
   "explanation": "Conditions score blends swell, wave energy, and wind with the open sandy shore calibration. La Jolla soft probabilistic model \u2014 development data only.  Prospective validation required before public accuracy claims.  See PROSPECTIVE_VALIDATION_PLAN.md.",
   "is_projected": false,
   "projected_from": null,
   "forecast_basis": "Open-Meteo marine components (coherent hourly swell)",
-  "report_text": "Dive Pro's beta model estimates 10-14 ft of visibility for 2026-12-15, a C grade. This is a forecast, not a measured visibility report. The model flags wind-driven mixing as constraints on clarity.\n\nAt the 6:54 PM PT issuance, the predicted tidal height was falling toward the next low tide at 7:31 PM PT. This is time-stamped tide context, not a promise of improving or declining clarity. Tidal height alone does not establish underwater current, slack water or visibility.\n\nA visibility grade does not assess entry safety or rip currents. Check the latest local surf forecast, actual entry and exit, water-quality advisories and your own limits. Conditions can differ between sheltered and exposed sites; clearer-looking water is not proof that an entry is suitable.",
+  "report_text": "Dive Pro's beta model estimates 10-14 ft of visibility for 2026-12-15, a C grade. This is a forecast, not a measured visibility report. Its supporting inputs include lower swell energy, dry recent conditions and an easing wave trend.\n\nUse the dated tide chart for tidal height and timing; a current tide phase is not established in this report. Tidal height alone does not establish underwater current, slack water or visibility.\n\nA visibility grade does not assess entry safety or rip currents. Check the latest local surf forecast, actual entry and exit, water-quality advisories and your own limits. Conditions can differ between sheltered and exposed sites; clearer-looking water is not proof that an entry is suitable.",
   "features": {
     "date": "2026-12-15",
     "coherent_swell_source": "hourly_max_height_event",
@@ -88,7 +89,7 @@
     "rain_24h_in": 0.0,
     "ml_rain_3day_in": 0.0,
     "ml_rain_7day_in": 0.0,
-    "ml_gust_max_mph": 11.9,
+    "ml_gust_max_mph": 10.5,
     "ml_sst_f": 71.1,
     "ml_sin_doy": -0.2759,
     "ml_cos_doy": 0.9612,
@@ -98,9 +99,9 @@
     "ml_buoy_dir_deg": 285,
     "ml_buoy_exp": 0.819,
     "ml_buoy_energy_wtd": 1.94,
-    "ml_wind_dir_deg": 22,
-    "ml_upwelling_wind": 0.616,
-    "ml_pressure_trend": -2.9,
+    "ml_wind_dir_deg": 70,
+    "ml_upwelling_wind": 0.0,
+    "ml_pressure_trend": -2.6,
     "ml_sst_anomaly": 11.1,
     "ml_wave_trend": -0.95,
     "ml_wave_accel": -0.92,
@@ -108,9 +109,9 @@
     "ml_tide_range_ft": 3.35,
     "ml_tide_morning_avg": 3.2,
     "wave_height_max_ft": 2.43,
-    "wind_speed_mean_mph": 5.44,
-    "wind_speed_max_mph": 8.5,
-    "wind_gust_max_mph": 11.9,
+    "wind_speed_mean_mph": 4.8,
+    "wind_speed_max_mph": 7.5,
+    "wind_gust_max_mph": 10.5,
     "wave_energy_mean_kj": 37.346,
     "wave_energy_max_kj": 37.346,
     "total_swell_height_mean_ft": 1.66,
@@ -120,10 +121,10 @@
     "short_period_swell_energy": 0.114,
     "long_period_swell_energy": 37.233,
     "mixed_swell_score": 1,
-    "wind_wave_churn_proxy": 3.681,
-    "wave_energy_wind_interaction": 317.444,
+    "wind_wave_churn_proxy": 3.248,
+    "wave_energy_wind_interaction": 280.098,
     "water_temp_estimate_f": 71.1,
-    "buoy_water_temp_f": 70.9,
+    "buoy_water_temp_f": 70.7,
     "buoy_water_temp_source": "ndbc_46254",
     "air_temp_max_f": 71.5,
     "air_temp_min_f": 47.5,
@@ -199,31 +200,31 @@
       },
       {
         "time": "17:00",
-        "speed_mph": 8.5
+        "speed_mph": 6.5
       },
       {
         "time": "18:00",
-        "speed_mph": 7.9
+        "speed_mph": 4.4
       },
       {
         "time": "19:00",
-        "speed_mph": 6.7
+        "speed_mph": 1.7
       },
       {
         "time": "20:00",
-        "speed_mph": 4.3
+        "speed_mph": 1.9
       },
       {
         "time": "21:00",
-        "speed_mph": 4.0
+        "speed_mph": 4.9
       },
       {
         "time": "22:00",
-        "speed_mph": 0.8
+        "speed_mph": 6.2
       },
       {
         "time": "23:00",
-        "speed_mph": 2.9
+        "speed_mph": 3.8
       }
     ],
     "wave_chart": [
@@ -422,8 +423,8 @@
         "height_ft": 2.25
       }
     ],
-    "tide_phase_reference_time_local": "2026-12-15T18:54:04.055332-08:00",
-    "tide_phase": "falling",
+    "tide_phase_reference_time_local": "2026-12-15T22:51:33.298883-08:00",
+    "tide_phase": "unknown",
     "tide_next_event": {
       "time": "19:31",
       "height_ft": 0.69,
