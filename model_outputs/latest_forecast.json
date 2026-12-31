@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-31T00:24:35+00:00",
+  "generated_at": "2026-12-31T20:50:33+00:00",
   "spot_slug": "la-jolla",
   "spot_name": "La Jolla",
   "location": "La Jolla, San Diego",
   "region": "California",
-  "date": "2026-12-30",
-  "numeric_score_0_100": 53,
+  "date": "2026-12-31",
+  "numeric_score_0_100": 51,
   "grade": "D",
   "grade_probabilities": {
-    "F": 0.47693119265107214,
-    "D": 0.1480888170455556,
-    "C": 0.37497999030337215,
+    "F": 0.5717913874902546,
+    "D": 0.1796499034603783,
+    "C": 0.24855870904936705,
     "B": 0.0,
     "A": 0.0,
     "A+": 0.0
   },
   "raw_grade_probabilities": {
-    "F": 0.47693119265107214,
-    "D": 0.1480888170455556,
-    "C": 0.37497999030337215,
+    "F": 0.5717913874902546,
+    "D": 0.1796499034603783,
+    "C": 0.24855870904936705,
     "B": 0.0,
     "A": 0.0,
     "A+": 0.0
   },
   "most_likely_grade": {
     "grade": "F",
-    "probability": 0.4769
+    "probability": 0.5718
   },
   "model_source": "soft_probabilistic",
   "display_policy_version": "v4-bimodal-aware",
@@ -35,12 +35,13 @@
     9
   ],
   "estimated_visibility_mid_ft": 7.0,
-  "raw_expected_vis_ft": 6.73,
-  "guardrail_applied": false,
+  "raw_expected_vis_ft": 5.67,
+  "guardrail_applied": true,
   "confidence": "medium",
   "best_window": "Early morning to late morning before wind builds",
   "risk_factors": [
     "Elevated surf can stir up the shallows.",
+    "Short-period wind wave adds local churn.",
     "Afternoon wind may texture the surface.",
     "Recent rain can reduce nearshore clarity."
   ],
@@ -51,180 +52,180 @@
   "is_projected": false,
   "projected_from": null,
   "forecast_basis": "Open-Meteo marine components (coherent hourly swell)",
-  "report_text": "Dive Pro's beta model estimates 5-9 ft of visibility for 2026-12-30, a D grade. This is a forecast, not a measured visibility report. The model flags swell energy, surface movement and wind-driven mixing as constraints on clarity.\n\nAt the 4:24 PM PT issuance, the predicted tidal height was falling toward the next low tide at 8:25 PM PT. This is time-stamped tide context, not a promise of improving or declining clarity. Tidal height alone does not establish underwater current, slack water or visibility.\n\nA visibility grade does not assess entry safety or rip currents. Check the latest local surf forecast, actual entry and exit, water-quality advisories and your own limits. Conditions can differ between sheltered and exposed sites; clearer-looking water is not proof that an entry is suitable.",
+  "report_text": "Dive Pro's beta model estimates 5-9 ft of visibility for 2026-12-31, a D grade. This is a forecast, not a measured visibility report. The model flags swell energy, surface movement and short-period wind-wave churn as constraints on clarity.\n\nAt the 12:50 PM PT issuance, the predicted tidal height was rising toward the next high tide at 4:13 PM PT. This is time-stamped tide context, not a promise of improving or declining clarity. Tidal height alone does not establish underwater current, slack water or visibility.\n\nA visibility grade does not assess entry safety or rip currents. Check the latest local surf forecast, actual entry and exit, water-quality advisories and your own limits. Conditions can differ between sheltered and exposed sites; clearer-looking water is not proof that an entry is suitable.",
   "features": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "coherent_swell_source": "hourly_max_height_event",
-    "surf_height_mean_ft": 6.3,
-    "surf_height_max_ft": 6.3,
-    "primary_swell_height_mean_ft": 5.77,
-    "primary_swell_height_max_ft": 5.77,
-    "primary_swell_period_mean_s": 10.35,
-    "primary_swell_period_max_s": 10.35,
-    "swell_wave_height_max_ft": 5.77,
-    "swell_wave_period_max_s": 10.35,
-    "swell_wave_direction_deg": 270,
+    "surf_height_mean_ft": 7.22,
+    "surf_height_max_ft": 7.22,
+    "primary_swell_height_mean_ft": 5.84,
+    "primary_swell_height_max_ft": 5.84,
+    "primary_swell_period_mean_s": 9.8,
+    "primary_swell_period_max_s": 9.8,
+    "swell_wave_height_max_ft": 5.84,
+    "swell_wave_period_max_s": 9.8,
+    "swell_wave_direction_deg": 264,
     "swell_direction_label": "W",
-    "wind_wave_height_max_ft": 1.57,
-    "wind_wave_period_max_s": 2.75,
-    "secondary_swell_height_ft": 2.95,
-    "secondary_swell_period_s": 12.25,
-    "secondary_swell_direction_deg": 279,
-    "secondary_swell_direction_label": "W",
-    "ml_p1_height_ft": 5.77,
-    "ml_p1_period_s": 10.35,
-    "ml_p1_direction_deg": 270,
-    "ml_p2_height_ft": 2.95,
-    "ml_p2_period_s": 12.25,
-    "ml_p2_direction_deg": 279,
-    "ml_ww_height_ft": 1.57,
-    "ml_ww_period_s": 2.75,
-    "ml_wave_yesterday_ft": 5.26,
-    "ml_wave_2d_ago_ft": 4.31,
-    "ml_wave_3d_ago_ft": 3.58,
-    "ml_wave_7d_avg_ft": 3.49,
-    "rain_target_day_forecast_in": 0.26,
-    "rain_prior_3day_in": 0.394,
-    "rain_prior_7day_in": 0.394,
-    "rain_24h_in": 0.26,
-    "ml_rain_3day_in": 0.394,
-    "ml_rain_7day_in": 0.394,
-    "ml_gust_max_mph": 21.7,
-    "ml_sst_f": 69.1,
-    "ml_sin_doy": -0.0215,
-    "ml_cos_doy": 0.9998,
+    "wind_wave_height_max_ft": 3.67,
+    "wind_wave_period_max_s": 3.9,
+    "secondary_swell_height_ft": 3.41,
+    "secondary_swell_period_s": 6.95,
+    "secondary_swell_direction_deg": 254,
+    "secondary_swell_direction_label": "WSW",
+    "ml_p1_height_ft": 5.84,
+    "ml_p1_period_s": 9.8,
+    "ml_p1_direction_deg": 264,
+    "ml_p2_height_ft": 3.41,
+    "ml_p2_period_s": 6.95,
+    "ml_p2_direction_deg": 254,
+    "ml_ww_height_ft": 3.67,
+    "ml_ww_period_s": 3.9,
+    "ml_wave_yesterday_ft": 5.82,
+    "ml_wave_2d_ago_ft": 5.26,
+    "ml_wave_3d_ago_ft": 4.31,
+    "ml_wave_7d_avg_ft": 3.85,
+    "rain_target_day_forecast_in": 0.358,
+    "rain_prior_3day_in": 0.654,
+    "rain_prior_7day_in": 0.654,
+    "rain_24h_in": 0.358,
+    "ml_rain_3day_in": 0.654,
+    "ml_rain_7day_in": 0.654,
+    "ml_gust_max_mph": 25.7,
+    "ml_sst_f": 68.6,
+    "ml_sin_doy": -0.0043,
+    "ml_cos_doy": 1.0,
     "ml_month": 12.0,
-    "ml_buoy_ht_ft": 5.77,
-    "ml_buoy_per_s": 10.35,
-    "ml_buoy_dir_deg": 270,
-    "ml_buoy_exp": 0.94,
-    "ml_buoy_energy_wtd": 32.428,
-    "ml_wind_dir_deg": 161,
+    "ml_buoy_ht_ft": 5.84,
+    "ml_buoy_per_s": 9.8,
+    "ml_buoy_dir_deg": 264,
+    "ml_buoy_exp": 0.97,
+    "ml_buoy_energy_wtd": 32.43,
+    "ml_wind_dir_deg": 166,
     "ml_upwelling_wind": 0.0,
-    "ml_pressure_trend": 3.2,
-    "ml_sst_anomaly": 9.1,
-    "ml_wave_trend": 1.77,
-    "ml_wave_accel": 0.95,
-    "ml_tide_min_ft": 1.16,
-    "ml_tide_range_ft": 3.4,
-    "ml_tide_morning_avg": 2.18,
-    "wave_height_max_ft": 6.3,
-    "wind_speed_mean_mph": 8.32,
-    "wind_speed_max_mph": 13.0,
-    "wind_gust_max_mph": 21.7,
-    "wave_energy_mean_kj": 295.696,
-    "wave_energy_max_kj": 295.696,
-    "total_swell_height_mean_ft": 5.99,
-    "total_swell_height_max_ft": 5.99,
-    "swell_power_proxy_mean": 295.696,
-    "swell_power_proxy_max": 295.696,
-    "short_period_swell_energy": 6.82,
-    "long_period_swell_energy": 288.876,
-    "mixed_swell_score": 2,
-    "wind_wave_churn_proxy": 56.299,
-    "wave_energy_wind_interaction": 3844.048,
-    "water_temp_estimate_f": 69.1,
-    "buoy_water_temp_f": 68.9,
+    "ml_pressure_trend": -3.5,
+    "ml_sst_anomaly": 8.6,
+    "ml_wave_trend": 1.97,
+    "ml_wave_accel": 0.56,
+    "ml_tide_min_ft": 1.28,
+    "ml_tide_range_ft": 3.5,
+    "ml_tide_morning_avg": 2.39,
+    "wave_height_max_ft": 7.22,
+    "wind_speed_mean_mph": 10.5,
+    "wind_speed_max_mph": 16.4,
+    "wind_gust_max_mph": 25.7,
+    "wave_energy_mean_kj": 367.599,
+    "wave_energy_max_kj": 367.599,
+    "total_swell_height_mean_ft": 6.9,
+    "total_swell_height_max_ft": 6.9,
+    "swell_power_proxy_mean": 367.599,
+    "swell_power_proxy_max": 367.599,
+    "short_period_swell_energy": 52.659,
+    "long_period_swell_energy": 314.94,
+    "mixed_swell_score": 3,
+    "wind_wave_churn_proxy": 235.024,
+    "wave_energy_wind_interaction": 6028.62,
+    "water_temp_estimate_f": 68.6,
+    "buoy_water_temp_f": 68.7,
     "buoy_water_temp_source": "ndbc_46254",
-    "air_temp_max_f": 61.4,
-    "air_temp_min_f": 54.7,
-    "tide_range_ft": 3.4,
+    "air_temp_max_f": 64.4,
+    "air_temp_min_f": 55.8,
+    "tide_range_ft": 3.5,
     "wind_chart": [
       {
         "time": "00:00",
-        "speed_mph": 6.0
-      },
-      {
-        "time": "01:00",
-        "speed_mph": 5.9
-      },
-      {
-        "time": "02:00",
-        "speed_mph": 7.0
-      },
-      {
-        "time": "03:00",
-        "speed_mph": 5.9
-      },
-      {
-        "time": "04:00",
-        "speed_mph": 7.8
-      },
-      {
-        "time": "05:00",
-        "speed_mph": 6.2
-      },
-      {
-        "time": "06:00",
-        "speed_mph": 7.0
-      },
-      {
-        "time": "07:00",
-        "speed_mph": 7.6
-      },
-      {
-        "time": "08:00",
-        "speed_mph": 8.1
-      },
-      {
-        "time": "09:00",
-        "speed_mph": 8.9
-      },
-      {
-        "time": "10:00",
-        "speed_mph": 12.0
-      },
-      {
-        "time": "11:00",
-        "speed_mph": 12.9
-      },
-      {
-        "time": "12:00",
-        "speed_mph": 9.0
-      },
-      {
-        "time": "13:00",
-        "speed_mph": 12.8
-      },
-      {
-        "time": "14:00",
-        "speed_mph": 10.7
-      },
-      {
-        "time": "15:00",
-        "speed_mph": 10.7
-      },
-      {
-        "time": "16:00",
-        "speed_mph": 12.5
-      },
-      {
-        "time": "17:00",
-        "speed_mph": 13.0
-      },
-      {
-        "time": "18:00",
-        "speed_mph": 11.0
-      },
-      {
-        "time": "19:00",
-        "speed_mph": 10.2
-      },
-      {
-        "time": "20:00",
         "speed_mph": 10.5
       },
       {
+        "time": "01:00",
+        "speed_mph": 10.6
+      },
+      {
+        "time": "02:00",
+        "speed_mph": 10.3
+      },
+      {
+        "time": "03:00",
+        "speed_mph": 7.9
+      },
+      {
+        "time": "04:00",
+        "speed_mph": 8.5
+      },
+      {
+        "time": "05:00",
+        "speed_mph": 11.5
+      },
+      {
+        "time": "06:00",
+        "speed_mph": 11.1
+      },
+      {
+        "time": "07:00",
+        "speed_mph": 11.2
+      },
+      {
+        "time": "08:00",
+        "speed_mph": 11.4
+      },
+      {
+        "time": "09:00",
+        "speed_mph": 11.0
+      },
+      {
+        "time": "10:00",
+        "speed_mph": 11.7
+      },
+      {
+        "time": "11:00",
+        "speed_mph": 13.8
+      },
+      {
+        "time": "12:00",
+        "speed_mph": 13.9
+      },
+      {
+        "time": "13:00",
+        "speed_mph": 15.4
+      },
+      {
+        "time": "14:00",
+        "speed_mph": 15.9
+      },
+      {
+        "time": "15:00",
+        "speed_mph": 16.4
+      },
+      {
+        "time": "16:00",
+        "speed_mph": 14.8
+      },
+      {
+        "time": "17:00",
+        "speed_mph": 12.3
+      },
+      {
+        "time": "18:00",
+        "speed_mph": 11.4
+      },
+      {
+        "time": "19:00",
+        "speed_mph": 11.1
+      },
+      {
+        "time": "20:00",
+        "speed_mph": 11.0
+      },
+      {
         "time": "21:00",
-        "speed_mph": 11.8
+        "speed_mph": 12.2
       },
       {
         "time": "22:00",
-        "speed_mph": 10.8
+        "speed_mph": 13.3
       },
       {
         "time": "23:00",
-        "speed_mph": 11.7
+        "speed_mph": 13.2
       }
     ],
     "wave_chart": [
@@ -238,221 +239,221 @@
       },
       {
         "time": "02:00",
-        "height_ft": 6.1
-      },
-      {
-        "time": "03:00",
-        "height_ft": 6.2
-      },
-      {
-        "time": "04:00",
-        "height_ft": 6.3
-      },
-      {
-        "time": "05:00",
-        "height_ft": 6.2
-      },
-      {
-        "time": "06:00",
         "height_ft": 6.0
       },
       {
+        "time": "03:00",
+        "height_ft": 6.0
+      },
+      {
+        "time": "04:00",
+        "height_ft": 6.0
+      },
+      {
+        "time": "05:00",
+        "height_ft": 6.0
+      },
+      {
+        "time": "06:00",
+        "height_ft": 6.2
+      },
+      {
         "time": "07:00",
-        "height_ft": 5.8
+        "height_ft": 6.2
       },
       {
         "time": "08:00",
-        "height_ft": 5.7
+        "height_ft": 6.4
       },
       {
         "time": "09:00",
-        "height_ft": 5.6
+        "height_ft": 6.6
       },
       {
         "time": "10:00",
-        "height_ft": 5.4
+        "height_ft": 6.8
       },
       {
         "time": "11:00",
-        "height_ft": 5.4
+        "height_ft": 6.9
       },
       {
         "time": "12:00",
-        "height_ft": 5.4
+        "height_ft": 7.1
       },
       {
         "time": "13:00",
-        "height_ft": 5.4
+        "height_ft": 7.2
       },
       {
         "time": "14:00",
-        "height_ft": 5.4
+        "height_ft": 7.2
       },
       {
         "time": "15:00",
-        "height_ft": 5.4
+        "height_ft": 7.2
       },
       {
         "time": "16:00",
-        "height_ft": 5.5
+        "height_ft": 7.2
       },
       {
         "time": "17:00",
-        "height_ft": 5.5
+        "height_ft": 7.2
       },
       {
         "time": "18:00",
-        "height_ft": 5.6
+        "height_ft": 7.0
       },
       {
         "time": "19:00",
-        "height_ft": 5.6
+        "height_ft": 7.0
       },
       {
         "time": "20:00",
-        "height_ft": 5.6
+        "height_ft": 6.9
       },
       {
         "time": "21:00",
-        "height_ft": 5.6
+        "height_ft": 6.8
       },
       {
         "time": "22:00",
-        "height_ft": 5.6
+        "height_ft": 6.8
       },
       {
         "time": "23:00",
-        "height_ft": 5.6
+        "height_ft": 6.9
       }
     ],
     "tide_chart": [
       {
         "time": "00:00",
-        "height_ft": 3.38
+        "height_ft": 2.97
       },
       {
         "time": "01:00",
-        "height_ft": 4.1
+        "height_ft": 3.77
       },
       {
         "time": "02:00",
-        "height_ft": 4.52
+        "height_ft": 4.42
       },
       {
         "time": "03:00",
-        "height_ft": 4.56
+        "height_ft": 4.78
       },
       {
         "time": "04:00",
-        "height_ft": 4.24
+        "height_ft": 4.78
       },
       {
         "time": "05:00",
-        "height_ft": 3.66
+        "height_ft": 4.43
       },
       {
         "time": "06:00",
-        "height_ft": 2.98
+        "height_ft": 3.79
       },
       {
         "time": "07:00",
-        "height_ft": 2.35
+        "height_ft": 3.0
       },
       {
         "time": "08:00",
-        "height_ft": 1.91
+        "height_ft": 2.24
       },
       {
         "time": "09:00",
-        "height_ft": 1.76
+        "height_ft": 1.63
       },
       {
         "time": "10:00",
-        "height_ft": 1.91
+        "height_ft": 1.3
       },
       {
         "time": "11:00",
-        "height_ft": 2.27
+        "height_ft": 1.28
       },
       {
         "time": "12:00",
-        "height_ft": 2.72
+        "height_ft": 1.52
       },
       {
         "time": "13:00",
-        "height_ft": 3.12
-      },
-      {
-        "time": "14:00",
-        "height_ft": 3.33
-      },
-      {
-        "time": "15:00",
-        "height_ft": 3.29
-      },
-      {
-        "time": "16:00",
-        "height_ft": 2.99
-      },
-      {
-        "time": "17:00",
-        "height_ft": 2.49
-      },
-      {
-        "time": "18:00",
         "height_ft": 1.93
       },
       {
+        "time": "14:00",
+        "height_ft": 2.38
+      },
+      {
+        "time": "15:00",
+        "height_ft": 2.73
+      },
+      {
+        "time": "16:00",
+        "height_ft": 2.84
+      },
+      {
+        "time": "17:00",
+        "height_ft": 2.78
+      },
+      {
+        "time": "18:00",
+        "height_ft": 2.54
+      },
+      {
         "time": "19:00",
-        "height_ft": 1.44
+        "height_ft": 2.2
       },
       {
         "time": "20:00",
-        "height_ft": 1.16
+        "height_ft": 1.89
       },
       {
         "time": "21:00",
-        "height_ft": 1.19
+        "height_ft": 1.73
       },
       {
         "time": "22:00",
-        "height_ft": 1.54
+        "height_ft": 1.8
       },
       {
         "time": "23:00",
-        "height_ft": 2.18
+        "height_ft": 2.15
       }
     ],
-    "tide_phase_reference_time_local": "2026-12-30T16:24:30.401363-08:00",
-    "tide_phase": "falling",
+    "tide_phase_reference_time_local": "2026-12-31T12:50:33.398306-08:00",
+    "tide_phase": "rising",
     "tide_next_event": {
-      "time": "20:25",
-      "height_ft": 1.13,
-      "type": "L"
+      "time": "16:13",
+      "height_ft": 2.9,
+      "type": "H"
     },
     "tide_slack_windows": [
       {
-        "around": "02:36",
-        "start": "02:06",
-        "end": "03:06",
+        "around": "03:30",
+        "start": "03:00",
+        "end": "04:00",
         "type": "H"
       },
       {
-        "around": "09:00",
-        "start": "08:30",
-        "end": "09:30",
+        "around": "10:35",
+        "start": "10:05",
+        "end": "11:05",
         "type": "L"
       },
       {
-        "around": "14:21",
-        "start": "13:51",
-        "end": "14:51",
+        "around": "16:13",
+        "start": "15:43",
+        "end": "16:43",
         "type": "H"
       },
       {
-        "around": "20:25",
-        "start": "19:55",
-        "end": "20:55",
+        "around": "21:13",
+        "start": "20:43",
+        "end": "21:43",
         "type": "L"
       }
     ],
@@ -466,8 +467,8 @@
       "embed": null
     }
   ],
-  "tide_source": "NOAA La Jolla 9410230 - 2026-12-30",
-  "wind_source": "Open-Meteo hourly wind - 2026-12-30",
+  "tide_source": "NOAA La Jolla 9410230 - 2026-12-31",
+  "wind_source": "Open-Meteo hourly wind - 2026-12-31",
   "description": "La Jolla dive visibility forecast \u2014 La Jolla Cove, Shores, Canyon, and adjacent kelp forest.  Model trained on La Jolla DivePro reports.  Development model: not validated for public accuracy claims.",
   "habitat": "Kelp forest and sand channels",
   "exposure": "Open sandy shore",
